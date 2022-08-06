@@ -33,5 +33,6 @@ Select on Upload Video<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/related%20Teacher%20not%20upload%20vid.JPG" height='500' width='900'><br><br>
 Scroll Down fill the form for uploading video, i notice that there is only Body part availabel in Title part like Chest, Abs, Biceps and so with out that it show the error<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/teacher%20select%20video.JPG" height='500' width='900'><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/fill%20the%20form%20of%20detail%20videos.JPG" height='500' width='900'><br><br>
 Click Upload!<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/we%20see%20the%20resul%20of%20uploaded%20video.JPG" height='500' width='900'><br><br>
