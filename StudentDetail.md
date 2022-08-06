@@ -1,6 +1,6 @@
 # Step 1 - Log In
 In this section student must have ID from related club to have access for Related club service feature<br><br>
-if Student have ID then select Student form drop down menu!<br><br>
+if Student have ID then select Student from drop down menu!<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/student%20login%20us%20registred.JPG"><br><br>
 if you don't have account it display the error message<br><br>
 LogIn us Registred, then it display the Student main page<br><br>
@@ -24,9 +24,9 @@ If task is complete then click on delete ...<br><br>
 Click on Training Video
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/now%20i%20select%20the%20catagore.JPG"><br><br>
 Select Your Choice ...<br><br>
-Related Body part training videos available, That related club uploaded for students<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/we%20see%20each%20catagore%20videos.JPG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/we%20see%20each%202.JPG"><br><br>
+Related Body part training videos available, That related club uploaded for students<br><br>
 # Step 5 - Another Student Login
 By using rational Database , each student have it's own ToDo task another Task will not displayed<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/its%20owm%20todo.JPG"><br><br>
