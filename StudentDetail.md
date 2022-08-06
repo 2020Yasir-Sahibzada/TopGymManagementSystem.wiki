@@ -20,6 +20,7 @@ Add changes and click submit!<br><br>
 Task is Changed<br><br>
 If task is complete then click on delete ...<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/i%20complete%20my%20task.JPG"><br><br>
+Task is removed form Data<br><br>
 # Step 4 - Available Video
 Click on Training Video
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/now%20i%20select%20the%20catagore.JPG"><br><br>
