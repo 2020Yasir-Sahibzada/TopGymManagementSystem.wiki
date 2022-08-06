@@ -5,6 +5,8 @@ click on register , if we have empty form, first name already, not match passwor
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Result%20Of%20Teacher%20Registration.JPG" height='500' width='900'><br><br>
 Error Message is...<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Error%20Result%20of%20Teacher%20Registraiton.JPG" height='500' width='900'><br><br>
+LogIn teacher ...<br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/one%20Teacher%20Login.JPG" height='500' width='900'><br><br>
 After Login it will show Main Page for Teacher<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Welcome%20page%20of%20Teacher.JPG" height='500' width='900'><br><br>
 Scroll Down...<br><br>
