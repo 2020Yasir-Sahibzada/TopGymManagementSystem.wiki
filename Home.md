@@ -1,4 +1,5 @@
 # Welcome to the TopGymManagementSystem wiki!<br>
+### Open Wiki as Desktop Mode
 This is my main enter page of website<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/mainPage%20with%20out%20login.JPG" width='900px' height='500px'><br><br>
 <br>
