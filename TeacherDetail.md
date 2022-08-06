@@ -1,6 +1,6 @@
 # Step 1
 Fill the form for Teacher Registration<br><br>
-<img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Teacher%20Registring.JPG" height='500' width='900'><br>
+<img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Teacher%20Registring.JPG" height='500' width='900'><br><br>
 click on register , if we have empty form, first name already, not match password then it will display the error message<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Result%20Of%20Teacher%20Registration.JPG" height='500' width='900'><br><br>
 Error Message is...<br><br>
@@ -12,7 +12,7 @@ Scroll Down...<br><br>
 # Step 2
 Select Student list for displaying available students<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/we%20see%20there%20is%20no%20student.JPG" height='500' width='900'><br><br>
-We see there is no student Registered, go back and click on Registration for Student registring as physically <br><br>
+We see there is no student Registered, go back and click on Registration for Student registring as physically , if we have error then it will display the erro<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/we%20Register%20Student.JPG" height='500' width='900'><br>
 Register multiple Time!<br><br>
 After Registring multiple time, go back and click on Student list<br><br>
