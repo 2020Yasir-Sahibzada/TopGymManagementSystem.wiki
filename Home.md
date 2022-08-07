@@ -1,4 +1,4 @@
-# Welcome to the TopGymManagementSystem wiki!<br>
+## Welcome to the TopGymManagementSystem wiki!<br>
 This is my main enter page of website<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/mainPage%20with%20out%20login.JPG"><br><br>
 <br>
