@@ -1,4 +1,4 @@
-## Step 1 - Teache Registration and Login
+## Step 1 - Teacher Registration and Login
 
 Fill the form for Teacher Registration<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/TopGymManagementSystem/blob/main/wikiImg/Teacher%20Registring.JPG"><br><br>
